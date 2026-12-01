@@ -14,10 +14,6 @@ services:
         generateValue: true
       - key: CHANNELS_API_KEY
         sync: false
-      - key: VAPID_PUBLIC_KEY
-        sync: false
-      - key: VAPID_PRIVATE_KEY
-        sync: false
       - key: VAPID_SUBJECT
         value: mailto:theprocesst1@gmail.com
       - key: WEB_HOST
